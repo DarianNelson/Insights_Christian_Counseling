@@ -104,7 +104,8 @@ export const therapistsData = [
       "Sliding scale available for private pay clients",
     ],
     insurance: [ // Displayed in FeesInsuranceCard component
-      
+      "Aetna",
+      "Blue Cross Blue Shield",
     ]
   }
 ];
