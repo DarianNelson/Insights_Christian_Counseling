@@ -106,6 +106,7 @@ export const therapistsData = [
     insurance: [ // Displayed in FeesInsuranceCard component
       "Aetna",
       "Blue Cross Blue Shield",
+      "Medicaid",
     ]
   }
 ];
